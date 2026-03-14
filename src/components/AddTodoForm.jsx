@@ -4,10 +4,10 @@ function AddTodoForm({ onAdd }) {
   const [text, setText] = useState('');
 
   const handleSubmit = (e) => {
-    e.preventDefault(); // предотвращаем перезагрузку страницы
+    e.preventDefault(); 
     if (text.trim()) {
       onAdd(text.trim());
-      setText(''); // очищаем поле после добавления
+      setText('');
     }
   };
 
